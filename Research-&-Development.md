@@ -10,11 +10,3 @@ Use tweeter's profile pic:
 
 Grab tweet (includes any links):
 "text": "We are working to resolve issues with application management & logging in to the dev portal: https://t.co/p5bOzH0k"
-
-var xmlHttp = new XMLHttpRequest();
-xmlHttp.onreadystatechange = function() { 
-if (xmlHttp.readyState == 4 && xmlHttp.status == 200)
-  callback(xmlHttp.responseText);
-}
-xmlHttp.open("GET", theUrl, true); // true for asynchronous 
-xmlHttp.send(null);
